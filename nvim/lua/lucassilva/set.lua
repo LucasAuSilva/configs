@@ -1,5 +1,7 @@
 
+
 -- Make nvim reload buffer when change happens
+vim.opt.fileformats = { "dos", "unix" }
 vim.opt.autoread = true
 
 -- Numbers on line
