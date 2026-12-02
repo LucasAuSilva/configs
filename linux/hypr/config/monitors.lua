@@ -20,6 +20,7 @@ hl.monitor({
     position  = "1920x0",
     scale     = "auto",
     supports_hdr = -1,
+    disabled = true,
 })
 
 hl.monitor({
